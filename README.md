@@ -26,10 +26,14 @@ https://amnezia.org/starter-guide
 > Supported processor architecture - x86-64.
 
 As **host** machine I checked:
-On a real machine (dedicated server):
+On a physical machine (dedicated server):
 - Ubuntu 20.04;
 
-On VirtualBox:
+On a virtual machine (VDS/VPS as a host server):
+- Ubuntu 24.04;
+- Ubuntu 26.04;
+
+In VirtualBox:
 - Ubuntu 24.04, 25.10;
 
 ## Installation
